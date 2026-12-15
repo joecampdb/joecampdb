@@ -4,6 +4,17 @@
 
 **Structural bioinformatics · AI for TechBio · molecular simulation**
 
+<!-- Conformer public job desk -->
+[![Conformer TechBio Job Desk. Browse industry openings in computational biophysics and drug discovery.](https://raw.githubusercontent.com/joecampdb/joecampdb/main/conformer-job-wire.svg)](https://joecampdb.github.io/conformer-job-desk/)
+
+**[Browse all TechBio jobs ↗](https://joecampdb.github.io/conformer-job-desk/)** · [Drug design](https://joecampdb.github.io/conformer-job-desk/?track=cadd) · [AI drug discovery](https://joecampdb.github.io/conformer-job-desk/?track=ai-drug-discovery) · [Discovery informatics](https://joecampdb.github.io/conformer-job-desk/?track=discovery-informatics) · [Applications scientist](https://joecampdb.github.io/conformer-job-desk/?track=applications-science)
+
+From the employer boards
+
+[![Current opening at Schrödinger](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjoecampdb.github.io%2Fconformer-job-desk%2Fdata%2Fboards.json&query=%24.schrdinger.items%5B0%5D.title&label=Schr%C3%B6dinger&color=15584E&style=flat-square&cacheSeconds=3600)](https://joecampdb.github.io/conformer-job-desk/) [![Current opening at Lila Sciences](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjoecampdb.github.io%2Fconformer-job-desk%2Fdata%2Fboards.json&query=%24.lilasciences.items%5B0%5D.title&label=Lila%20Sciences&color=15584E&style=flat-square&cacheSeconds=3600)](https://joecampdb.github.io/conformer-job-desk/)
+
+<!-- End Conformer public job desk -->
+
 <br>
 
 <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/knot_writhe_ssfm_vs_painn.gif" alt="Ray-marched animation of a knotted trefoil polymer rolled out by two learned surrogates. The SSFM-style stepper holds the knot while the PaiNN-style stepper unties it, shown by the writhe traces below." width="100%">

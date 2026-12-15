@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="174" viewBox="0 0 960 174" role="img" aria-labelledby="title desc">
+<title id="title">Conformer | TechBio Job Desk</title>
+<desc id="desc">Browse industry openings in computational biophysics, drug design and discovery informatics.</desc>
+<style>
+.roll { animation: slide 24s linear infinite; }
+@keyframes slide { from { transform: translateX(0); } to { transform: translateX(-960px); } }
+@media (prefers-reduced-motion: reduce) { .roll { animation: none; } }
+</style>
+<defs><g id="beat" fill="#bdf0da" font-family="Arial, sans-serif" font-size="17">
+<text x="24" y="158">Computational biophysics</text><text x="276" y="158">AI drug discovery</text><text x="496" y="158">Discovery informatics</text><text x="740" y="158">Applications science</text>
+<g fill="#66bca9"><circle cx="251" cy="152" r="3"/><circle cx="471" cy="152" r="3"/><circle cx="715" cy="152" r="3"/><circle cx="951" cy="152" r="3"/></g></g></defs>
+<rect width="960" height="174" fill="#092e32"/>
+<rect x="26" y="23" width="34" height="4" fill="#bdf0a6"/>
+<text x="70" y="31" fill="#bdf0da" font-family="Arial, sans-serif" font-size="17" letter-spacing="2">INDUSTRY VACANCIES</text>
+<text x="24" y="105" fill="#fbfaf1" font-family="Georgia, serif" font-size="67">Conformer</text>
+<text x="932" y="100" text-anchor="end" fill="#fbfaf1" font-family="Arial, sans-serif" font-size="30">TechBio Job Desk &#8599;</text>
+<path d="M0 128H960" stroke="#4c7a76"/>
+<g class="roll"><use href="#beat"/><use href="#beat" x="960"/></g>
+</svg>
