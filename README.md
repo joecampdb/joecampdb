@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm JoeCamPDB 👋
+# <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/profile-hero.svg" alt="Hey, I’m JoeCamPDB 👋" width="100%">
 
 **Structural bioinformatics · AI for TechBio · molecular simulation**
 
@@ -11,13 +11,17 @@
 
 From the employer boards
 
-[![Current opening at Schrödinger](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjoecampdb.github.io%2Fconformer-job-desk%2Fdata%2Fboards.json&query=%24.schrdinger.items%5B0%5D.title&label=Schr%C3%B6dinger&color=15584E&style=flat-square&cacheSeconds=3600)](https://joecampdb.github.io/conformer-job-desk/) [![Current opening at Lila Sciences](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjoecampdb.github.io%2Fconformer-job-desk%2Fdata%2Fboards.json&query=%24.lilasciences.items%5B0%5D.title&label=Lila%20Sciences&color=15584E&style=flat-square&cacheSeconds=3600)](https://joecampdb.github.io/conformer-job-desk/)
+[![Current opening at Schrödinger](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjoecampdb.github.io%2Fconformer-job-desk%2Fdata%2Fboards.json&query=%24.schrdinger.items%5B0%5D.title&label=Schr%C3%B6dinger&color=244950&labelColor=12242e&style=flat&cacheSeconds=3600)](https://joecampdb.github.io/conformer-job-desk/) [![Current opening at Lila Sciences](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjoecampdb.github.io%2Fconformer-job-desk%2Fdata%2Fboards.json&query=%24.lilasciences.items%5B0%5D.title&label=Lila%20Sciences&color=244950&labelColor=12242e&style=flat&cacheSeconds=3600)](https://joecampdb.github.io/conformer-job-desk/)
 
 <!-- End Conformer public job desk -->
 
 <br>
 
-<img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/knot_writhe_ssfm_vs_painn.gif" alt="Ray-marched animation of a knotted trefoil polymer rolled out by two learned surrogates. The SSFM-style stepper holds the knot while the PaiNN-style stepper unties it, shown by the writhe traces below." width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/knot-study-still.webp">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/knot-study-mobile.webp">
+  <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/knot-study.webp" alt="Ray-marched animation of a knotted trefoil polymer rolled out by two learned surrogates. The SSFM-style stepper holds the knot while the PaiNN-style stepper unties it, shown by the writhe traces below." width="100%">
+</picture>
 
 <sub>**A knot is a metric your structural scores can't see.** Same trefoil, two learned surrogates,
 ray-marched as SDF tubes with soft self-shadows. The SSFM-style stepper (green) tracks reference writhe at |w| ≈ 3.5
@@ -33,11 +37,14 @@ using modern AI techniques (e.g. geometric deep learning).
 While I maintain interest in genomics and transcriptomics, my primary efforts are now centered on
 structural bioinformatics, co-folding algorithms, and related AI methods.
 
----
 
-## Selected work
+<a id="selected-work"></a>
 
-### 🪢 Does the surrogate keep the knot?
+## <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/section-work.svg" alt="Selected work" width="100%">
+
+<a id="-does-the-surrogate-keep-the-knot"></a>
+
+### <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/project-knot.svg" alt="Does the surrogate keep the knot?" width="100%">
 **Topology preservation in learned polymer-dynamics models**
 
 Learned surrogates for molecular dynamics are graded on *structure* (radius of gyration, contacts)
@@ -52,14 +59,18 @@ at all.
 
 > Stability — not expressivity, not topology-conditioning — is what preserves topology.
 
-### 🧫 MEM-CALVADOS membrane pipeline
+<a id="-mem-calvados-membrane-pipeline"></a>
+
+### <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/project-membrane.svg" alt="MEM-CALVADOS membrane pipeline" width="100%">
 **Coarse-grained membranes, from force field to ray-traced frame**
 
 End-to-end simulation and analysis for coarse-grained bilayers and vesicles: curvature and
 electrostatics analysis, HCN1 in a membrane environment, vesicle systems up to 35 nm, and an
 OVITO/Tachyon rendering path that turns trajectories into publication frames.
 
-### 🧬 DNA origami nanoswitches
+<a id="-dna-origami-nanoswitches"></a>
+
+### <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/project-origami.svg" alt="DNA origami nanoswitches" width="100%">
 **Characterizing the bond angle distribution of DNA origami nanoswitches — master's thesis, 2025**
 
 Scaffold extensions on a DNA origami nanoswitch, built in oxView and simulated with the oxDNA2
@@ -72,9 +83,10 @@ decaying exponentially — longer linkers **stabilize** the joint rather than lo
 
 https://github.com/user-attachments/assets/919276d8-6a91-46fc-bdd3-2cc9d2bb8c4b
 
----
 
-## About me
+<a id="about-me"></a>
+
+## <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/section-about.svg" alt="About me" width="100%">
 
 - Background in structural biology, materials science, computational epigenetics, and neuroscience.
 - Passionate about understanding systems at molecular, biological, and computational levels.
@@ -83,30 +95,32 @@ https://github.com/user-attachments/assets/919276d8-6a91-46fc-bdd3-2cc9d2bb8c4b
 - 💬 Ask me about protein folding algorithms, geometric deep learning on biomolecules, or AlphaFold variants.
 - ⚡ Fun fact: humans are about one centimeter taller in the morning than at night, from spinal disc decompression.
 
-## Toolkit
+<a id="toolkit"></a>
+
+## <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/main/assets/glass/section-toolkit.svg" alt="Toolkit" width="100%">
 
 **Structure prediction & design**
 
-![AlphaFold](https://img.shields.io/badge/AlphaFold-4285F4?style=flat-square&logo=google&logoColor=white)
-![ColabFold](https://img.shields.io/badge/ColabFold-FF9900?style=flat-square&logo=jupyter&logoColor=white)
-![Boltz-2](https://img.shields.io/badge/Boltz--2-4A90E2?style=flat-square)
-![ProteinMPNN](https://img.shields.io/badge/ProteinMPNN-6A1B9A?style=flat-square)
-![DiffDock](https://img.shields.io/badge/DiffDock-7E57C2?style=flat-square)
-![AutoDock](https://img.shields.io/badge/AutoDock-388E3C?style=flat-square)
+<kbd>AlphaFold</kbd>
+<kbd>ColabFold</kbd>
+<kbd>Boltz-2</kbd>
+<kbd>ProteinMPNN</kbd>
+<kbd>DiffDock</kbd>
+<kbd>AutoDock</kbd>
 
 **Geometric deep learning**
 
-![PyTorch Geometric](https://img.shields.io/badge/PyTorch%20Geometric-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![e3nn](https://img.shields.io/badge/e3nn-0769AD?style=flat-square&logo=python&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+<kbd>PyTorch Geometric</kbd>
+<kbd>e3nn</kbd>
+<kbd>CUDA</kbd>
 
 **Simulation**
 
-![GROMACS](https://img.shields.io/badge/GROMACS-1565C0?style=flat-square)
-![OpenMM](https://img.shields.io/badge/OpenMM-005571?style=flat-square)
-![LAMMPS](https://img.shields.io/badge/LAMMPS-0277BD?style=flat-square)
-![oxDNA](https://img.shields.io/badge/oxDNA-2E7D32?style=flat-square)
-![MDAnalysis](https://img.shields.io/badge/MDAnalysis-FF6F00?style=flat-square)
+<kbd>GROMACS</kbd>
+<kbd>OpenMM</kbd>
+<kbd>LAMMPS</kbd>
+<kbd>oxDNA</kbd>
+<kbd>MDAnalysis</kbd>
 
 ---
 
