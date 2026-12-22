@@ -70,9 +70,9 @@ Scaffold extensions on a DNA origami nanoswitch, built in oxView and simulated w
 force field in LAMMPS. The thesis went after one mechanical property of these devices: how the
 **bond angle distribution** across a flexible linker responds to linker length.
 
-The obvious hypothesis is that a longer linker buys more conformational freedom. It doesn't.
-Across linkers of 10, 20, 30 and 40 nucleotides, angular variance *falls* as the linker grows,
-decaying exponentially — longer linkers **stabilize** the joint rather than loosening it.
+[![Angular standard deviation in simulations of the DNA hinge decreased from 6.24° at 10 nucleotides to 3.74° at 20, 2.68° at 30 and 2.27° at 40.](assets/hinge-angle-spread.png)](https://github.com/joecampdb/masters-thesis/blob/main/analysis/stiffness_table.csv)
+
+The 40-nucleotide linker had **64% less angular spread** than the 10-nucleotide linker in these simulations. [Thesis and simulation files](https://github.com/joecampdb/masters-thesis) · [Four-design data table](https://github.com/joecampdb/masters-thesis/blob/main/analysis/stiffness_table.csv)
 
 https://github.com/user-attachments/assets/919276d8-6a91-46fc-bdd3-2cc9d2bb8c4b
 
