@@ -1,3 +1,16 @@
+## Pinned projects
+
+<table>
+<tr>
+<td width="50%"><strong><a href="https://github.com/joecampdb/CleftRank">CleftRank</a></strong><br>Rank three candidate binding pockets from an apo protein structure.</td>
+<td width="50%"><strong><a href="https://github.com/joecampdb/biophysics_knot_invariance">Knot invariance</a></strong><br>Test whether learned polymer simulations preserve a trefoil knot.</td>
+</tr>
+<tr>
+<td><strong><a href="https://github.com/joecampdb/chaperone-flow">Chaperone Flow</a></strong><br>Compare molecular dynamics forecasts with the observed trajectory.</td>
+<td><strong><a href="https://github.com/joecampdb/conformer-job-desk">Conformer Job Desk</a></strong><br>Browse computational biophysics and drug discovery openings.</td>
+</tr>
+</table>
+
 <div align="center">
 
 # Hey, I'm JoeCamPDB 👋
