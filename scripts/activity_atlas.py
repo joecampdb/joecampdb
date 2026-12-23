@@ -19,9 +19,9 @@ from atlas_light import light_map
 
 USER = "joecampdb"
 RES = 42
-PAPER = "#f7f5eb"
-INK = "#173c40"
-MUTED = "#47656b"
+CANVAS = "#0d1117"
+INK = "#f0f6fc"
+MUTED = "#9198a1"
 MOSS = ("#dce8a7", "#b3d48b", "#84bc81", "#509c75", "#277c5d", "#165842")
 WATER = ("#d9ebf1", "#bddbe6", "#98c6d9", "#7aafcb", "#6799b7", "#5886a4")
 
@@ -153,7 +153,7 @@ def card(counts, terrain, mobile):
     width, height = (520, 870) if mobile else (1200, 650)
     left, top, mw, mh = (52, 123, 444, 620) if mobile else (100, 122, 1054, 384)
     factor = 2
-    sheet = Image.new("RGB", (width*factor, height*factor), PAPER)
+    sheet = Image.new("RGB", (width*factor, height*factor), CANVAS)
     draw = ImageDraw.Draw(sheet)
     families = {
         "serif": ("georgia.ttf", "LiberationSerif-Regular.ttf", "DejaVuSerif.ttf"),
@@ -182,7 +182,7 @@ def card(counts, terrain, mobile):
         draw.rectangle([round(x*factor),round(y*factor),round((x+w)*factor)-1,round((y+h)*factor)-1],fill=fill)
 
     def marker(x, y):
-        for radius, stroke, weight in [(4.6, "#fef9df", 3.0), (4.6, INK, 1.2)]:
+        for radius, stroke, weight in [(4.6, "#fef9df", 3.0), (4.6, "#173c40", 1.2)]:
             draw.ellipse(tuple(round(p*factor) for p in (x-radius,y-radius,x+radius,y+radius)),
                          outline=stroke, width=round(weight*factor))
 
@@ -197,7 +197,7 @@ def card(counts, terrain, mobile):
     shape = terrain.transpose(Image.Transpose.TRANSPOSE) if mobile else terrain
     sheet.paste(shape.resize((mw*factor, mh*factor), Image.Resampling.LANCZOS), (left*factor, top*factor))
     frame = [(left,top),(left+mw,top),(left+mw,top+mh),(left,top+mh),(left,top)]
-    line(frame, "#789694")
+    line(frame, "#3d444d")
     for month in range(1, 13):
         if mobile:
             cx = left + (month-.5)*mw/12
@@ -209,12 +209,12 @@ def card(counts, terrain, mobile):
         major = day in [1,5,10,15,20,25,31]
         if mobile:
             cy = top + (day-.5)*mh/31
-            line([(left-4,cy),(left,cy)], "#829894")
+            line([(left-4,cy),(left,cy)], "#697581")
             if major:
                 label(left-9,cy,day,14,INK,anchor="rm")
         else:
             cx = left + (day-.5)*mw/31
-            line([(cx,top-4),(cx,top)], "#829894")
+            line([(cx,top-4),(cx,top)], "#697581")
             if major:
                 label(cx,top-15,day,15,INK,anchor="mm")
     label(left-10 if mobile else left-13,top-15,"Day",12,MUTED,"sans","rm")
@@ -238,7 +238,7 @@ def card(counts, terrain, mobile):
     for d in (4,9):
         line([(neutral_x+d,legend_y-6),(neutral_x,legend_y-6+d)],"#a6ada0")
     label(neutral_x+21,legend_y,"No date",15)
-    line([(start,legend_y+24),(width-margin,legend_y+24)],"#b4c2b5")
+    line([(start,legend_y+24),(width-margin,legend_y+24)],"#3d444d")
     if counts[peak]:
         marker(start+6,legend_y+49)
         noun = "contribution" if counts[peak] == 1 else "contributions"

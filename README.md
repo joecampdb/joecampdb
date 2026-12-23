@@ -131,8 +131,8 @@ https://github.com/user-attachments/assets/919276d8-6a91-46fc-bdd3-2cc9d2bb8c4b
 ## GitHub activity
 
 <picture>
-  <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/joecampdb/joecampdb/atlas-assets/contribution-atlas-mobile.png">
-  <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/atlas-assets/contribution-atlas.png" width="100%" alt="Watercolor contribution atlas for the current year. Blue water marks zero contributions. Green islands rise with activity. The ring marks the busiest day.">
+  <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/joecampdb/joecampdb/atlas-assets/contribution-atlas-mobile.png?frame=dark">
+  <img src="https://raw.githubusercontent.com/joecampdb/joecampdb/atlas-assets/contribution-atlas.png?frame=dark" width="100%" alt="Watercolor contribution atlas for the current year. Blue water marks zero contributions. Green islands rise with activity. The ring marks the busiest day.">
 </picture>
 
 [Daily counts (JSON)](https://github.com/joecampdb/joecampdb/blob/atlas-assets/calendar.json)
