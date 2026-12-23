@@ -20,6 +20,7 @@ from atlas_light import light_map
 USER = "joecampdb"
 RES = 42
 CANVAS = "#0d1117"
+HATCH = "#3d444d"
 INK = "#f0f6fc"
 MUTED = "#9198a1"
 MOSS = ("#dce8a7", "#b3d48b", "#84bc81", "#509c75", "#277c5d", "#165842")
@@ -141,7 +142,7 @@ def paint(counts):
     raster = Image.alpha_composite(raster, ink).convert("RGB")
     # Unobserved or nonexistent dates must not look like zero-contribution water.
     hatch = (ix + iy) % 12 < 1
-    neutral = np.where(hatch[..., None], [207, 208, 194], [239, 238, 226]).astype("uint8")
+    neutral = np.where(hatch[..., None], ImageColor.getrgb(HATCH), ImageColor.getrgb(CANVAS)).astype("uint8")
     raster.paste(Image.fromarray(neutral), mask=Image.fromarray(np.uint8(~seen)*255))
     actual = land[RES//2::RES, RES//2::RES]
     if not np.array_equal(actual[valid], (grid > 0)[valid]):
@@ -234,9 +235,11 @@ def card(counts, terrain, mobile):
     land_label = f"1–{counts[peak]} · Land" if counts[peak] > 1 else "1+ · Land"
     label(ramp_x+ramp_w+9,legend_y,land_label,15)
     neutral_x = width-margin-(103 if mobile else 160)
-    box(neutral_x,legend_y-6,14,13,"#e1e2d4")
+    box(neutral_x,legend_y-6,14,13,CANVAS)
+    draw.rectangle((neutral_x*factor, (legend_y-6)*factor, (neutral_x+14)*factor-1,
+                    (legend_y+7)*factor-1), outline=HATCH, width=factor)
     for d in (4,9):
-        line([(neutral_x+d,legend_y-6),(neutral_x,legend_y-6+d)],"#a6ada0")
+        line([(neutral_x+d,legend_y-6),(neutral_x,legend_y-6+d)],HATCH)
     label(neutral_x+21,legend_y,"No date",15)
     line([(start,legend_y+24),(width-margin,legend_y+24)],"#3d444d")
     if counts[peak]:

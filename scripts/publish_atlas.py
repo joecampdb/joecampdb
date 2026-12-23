@@ -41,6 +41,8 @@ def validate(files):
             image.verify()
         with Image.open(BytesIO(files[name])) as image:
             pixels = image.convert("RGB")
+        if pixels.getpixel((0, 0)) != (13, 17, 23):
+            raise ValueError(f"{name} must use GitHub's dark canvas")
         # Logical centers of the two annotated calendar orientations.
         for month, row in enumerate(rows):
             for day in range(31):
@@ -50,7 +52,8 @@ def validate(files):
                     x, y = 100 + (day + .5) * 1054 / 31, 122 + (month + .5) * 384 / 12
                 red, green, blue = pixels.getpixel((int(x), int(y)))
                 if day >= len(row):
-                    if not (red + 3 >= green > blue):
+                    # Antialiasing blends the dark canvas and graphite hatch.
+                    if not (blue <= 85 and 0 < blue - green <= 14 and 0 < green - red <= 12):
                         raise ValueError(f"{name} contains activity outside the declared dates")
                     continue
                 count = row[day]
